@@ -1,0 +1,17 @@
+# Entorno virtual.
+entorno/
+.venv/
+
+# Archivos temporales de Python.
+__pycache__/
+*.pyc
+
+# Ranking local de cada computadora.
+ranking.json
+
+# Archivos de compilación.
+build/
+dist/
+
+# Archivos temporales de publicación web.
+web-cache/
